@@ -33,12 +33,12 @@
 <p>Tirelire est une application de gestion de finances personnelles conçue pour
 fonctionner <strong>hors ligne</strong>. Le respect de votre vie privée est au cœur de sa
 conception : rien ne quitte votre appareil sans une action de votre part, et
-l'application ne comporte aucune fonctionnalité de suivi. Deux fonctions
-facultatives utilisent un serveur : la comparaison des prix et la synchronisation
-entre vos appareils.</p>
+l'application ne comporte aucune fonctionnalité de suivi. Trois fonctions
+facultatives utilisent un serveur : la comparaison des prix, la synchronisation
+entre vos appareils et les comptes partagés avec d'autres personnes.</p>
 
 <h2>Données que nous collectons</h2>
-<p><strong>Aucune, sauf si vous choisissez d'utiliser l'une des deux fonctions
+<p><strong>Aucune, sauf si vous choisissez d'utiliser l'une des trois fonctions
 ci-dessous.</strong></p>
 
 <h2>Comparaison des prix (facultative)</h2>
@@ -63,10 +63,35 @@ n'est envoyé avant votre réponse.</p>
   retirés du serveur, dès que l'appareil est connecté.</li>
 </ul>
 
-<h2>Synchronisation (facultative)</h2>
-<p>Si vous l'activez, vos données sont <strong>chiffrées sur votre appareil</strong>
-avant d'être envoyées au serveur, avec une clé protégée par votre phrase secrète. Le
-serveur et les développeurs ne peuvent pas les lire.</p>
+<h2>Compte et synchronisation (facultatifs)</h2>
+<p>Pour retrouver vos données sur plusieurs appareils, vous pouvez créer un compte
+Tirelire, sans nom, e-mail ni mot de passe : l'application tire au hasard un code, que
+vous gardez, et vous choisissez un PIN à 6 chiffres. Ni le code ni le PIN ne sont
+envoyés au serveur.</p>
+<ul>
+  <li>Vos données sont <strong>chiffrées sur votre appareil</strong> avant l'envoi, avec
+  une clé protégée par votre code et votre PIN. Le serveur et les développeurs ne
+  peuvent pas les lire, ni les retrouver si vous perdez votre code et vos appareils.</li>
+  <li>Le serveur conserve, lisibles : un identifiant tiré au hasard, une empreinte qui
+  vérifie votre PIN, le nom donné à chaque appareil (par exemple « Android »), la date de
+  son ajout, et pour chaque élément chiffré son type, sa taille et l'heure de
+  sa modification.</li>
+  <li>Votre adresse IP est visible du serveur au moment de l'échange. Elle sert à limiter
+  les abus et n'est pas enregistrée avec votre compte.</li>
+</ul>
+
+<h2>Comptes partagés (facultatifs)</h2>
+<p>Vous pouvez partager un compte avec une personne de votre choix, au moyen d'une
+invitation valable une seule fois, pendant 24 heures.</p>
+<ul>
+  <li>Les personnes invitées voient <strong>tout ce que contient ce compte</strong>, y
+  compris ce qui y était déjà, et le prénom que vous avez indiqué. Elles ne voient rien
+  de vos autres comptes.</li>
+  <li>Ces données sont chiffrées de la même façon. Le serveur sait quels comptes Tirelire
+  partagent un même espace, sans pouvoir en lire le nom, les prénoms ni les montants.</li>
+  <li>Si vous arrêtez le partage, chacun garde une copie du compte tel qu'il était à ce
+  moment-là.</li>
+</ul>
 
 <h2>Données que vous saisissez dans l'application</h2>
 <p>Toutes les données que vous créez dans Tirelire — comptes, transactions,
@@ -78,7 +103,7 @@ l'application :</p>
   <li>sur mobile et ordinateur : une base de données SQLite locale ;</li>
   <li>sur le web : le stockage IndexedDB de votre navigateur.</li>
 </ul>
-<p>Elles ne quittent votre appareil que par les deux fonctions facultatives décrites
+<p>Elles ne quittent votre appareil que par les trois fonctions facultatives décrites
 plus haut, ou par un export que vous déclenchez vous-même.</p>
 
 <h2>Import et export de fichiers</h2>
@@ -90,9 +115,12 @@ intégralement sur votre appareil ; aucun fichier n'est transmis à un tiers.</p
 <h2>Permissions</h2>
 <p>L'application utilise l'accès aux fichiers que vous choisissez, le microphone si
 vous dictez une dépense (la reconnaissance vocale est assurée par le service de votre
-téléphone), les notifications si vous gardez le rappel du soir, et l'accès réseau pour
-les deux fonctions facultatives. Elle ne demande ni votre localisation, ni vos
-contacts, ni la caméra : votre département ou canton est celui que vous indiquez.</p>
+téléphone), les notifications si vous gardez le rappel du soir, l'appareil photo si
+vous scannez un code Tirelire, et l'accès réseau pour les trois fonctions facultatives.
+L'image de l'appareil photo est analysée sur votre téléphone ; elle n'est ni enregistrée
+ni envoyée. Sur Android, cette lecture utilise ML Kit, un composant de Google qui peut
+lui transmettre des données techniques sur son fonctionnement, jamais les images.
+L'application ne demande ni votre localisation, ni vos contacts : votre département ou canton est celui que vous indiquez.</p>
 
 <h2>Suivi et publicité</h2>
 <p>Tirelire ne contient <strong>aucun outil d'analyse, de suivi ou de publicité</strong>, et
@@ -104,6 +132,10 @@ tout moment en effaçant les données de l'application ou en la désinstallant. 
 désinstallation supprime définitivement l'ensemble des données locales. Si vous partagez vos
 prix, arrêtez d'abord le partage dans l'application pour les retirer du serveur ; à
 défaut, ils ne sont plus montrés au bout de 18 mois, puis supprimés.</p>
+<p>Si vous avez un compte Tirelire, désinstaller l'application ne le supprime pas :
+choisissez « supprimer mon compte » dans l'application, ce qui efface du serveur vos
+données chiffrées et la liste de vos appareils. Un compte partagé reste disponible pour
+les autres personnes qui l'utilisent.</p>
 
 <h2>Enfants</h2>
 <p>L'application convient à tous les publics et ne s'adresse pas aux enfants en
