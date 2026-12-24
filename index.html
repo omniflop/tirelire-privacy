@@ -28,7 +28,7 @@
 </head>
 <body>
 <h1>Politique de confidentialité — Tirelire</h1>
-<p class="updated">Dernière mise à jour : 23 décembre 2026</p>
+<p class="updated">Dernière mise à jour : 24 décembre 2026</p>
 
 <p>Tirelire est une application de gestion de finances personnelles conçue pour
 fonctionner <strong>hors ligne</strong>. Le respect de votre vie privée est au cœur de sa
@@ -53,12 +53,12 @@ n'est envoyé avant votre réponse.</p>
   <li><strong>Si vous choisissez de voir sans partager</strong>, seules la nature du
   frais, la formule et la zone recherchées sont envoyées, pour obtenir les prix.</li>
   <li>Un prix n'est montré aux autres que sous forme de valeur médiane, à partir de
-  trois prix pour le même établissement et la même formule.</li>
+  cinq prix pour le même établissement et la même formule.</li>
   <li>Le mois de l'envoi est conservé, pas la date exacte. Un prix n'est plus
   montré au-delà de 18 mois après son dernier envoi, puis il est supprimé.</li>
   <li>Comme pour tout service en ligne, votre adresse IP est visible du serveur au
-  moment de l'échange. Elle sert à limiter les abus et n'est pas enregistrée avec
-  les prix.</li>
+  moment de l'échange. Elle sert à limiter les abus : elle est gardée
+  en mémoire environ un jour et n'est pas enregistrée avec les prix.</li>
   <li>Vous pouvez arrêter à tout moment dans l'application : vos prix sont alors
   retirés du serveur, dès que l'appareil est connecté.</li>
 </ul>
@@ -86,7 +86,7 @@ invitation valable une seule fois, pendant 24 heures.</p>
 <ul>
   <li>Les personnes invitées voient <strong>tout ce que contient ce compte</strong>, y
   compris ce qui y était déjà, et le prénom que vous avez indiqué. Elles ne voient rien
-  de vos autres comptes.</li>
+  de vos autres comptes. Chacune peut à son tour inviter quelqu'un.</li>
   <li>Ces données sont chiffrées de la même façon. Le serveur sait quels comptes Tirelire
   partagent un même espace, sans pouvoir en lire le nom, les prénoms ni les montants.</li>
   <li>Si vous arrêtez le partage, chacun garde une copie du compte tel qu'il était à ce
@@ -106,16 +106,21 @@ l'application :</p>
 <p>Elles ne quittent votre appareil que par les trois fonctions facultatives décrites
 plus haut, ou par un export que vous déclenchez vous-même.</p>
 
+<p>Sur Android, l'application n'est pas incluse dans la sauvegarde Google de votre
+téléphone. Sur iPhone, elle peut faire partie de votre sauvegarde iCloud, selon vos
+réglages.</p>
+
 <h2>Import et export de fichiers</h2>
-<p>Tirelire vous permet d'importer et d'exporter vos transactions au format CSV.
-Ces fichiers sont lus et écrits localement, à l'emplacement que vous choisissez
+<p>Tirelire vous permet d'importer vos relevés au format CSV, et de sauvegarder vos
+données dans un fichier. Ce fichier n'est pas chiffré : gardez-le en lieu sûr. Ces fichiers sont lus et écrits localement, à l'emplacement que vous choisissez
 via le sélecteur de fichiers de votre système. Ce traitement se fait
 intégralement sur votre appareil ; aucun fichier n'est transmis à un tiers.</p>
 
 <h2>Permissions</h2>
 <p>L'application utilise l'accès aux fichiers que vous choisissez, le microphone si
 vous dictez une dépense (la reconnaissance vocale est assurée par le service de votre
-téléphone), les notifications si vous gardez le rappel du soir, l'appareil photo si
+téléphone ou de votre navigateur, par exemple celui de Google ou d'Apple, qui peut
+envoyer votre voix à ses serveurs ; Tirelire n'enregistre pas le son), les notifications si vous gardez le rappel du soir, l'appareil photo si
 vous scannez un code Tirelire, et l'accès réseau pour les trois fonctions facultatives.
 L'image de l'appareil photo est analysée sur votre téléphone ; elle n'est ni enregistrée
 ni envoyée. Sur Android, cette lecture utilise ML Kit, un composant de Google qui peut
