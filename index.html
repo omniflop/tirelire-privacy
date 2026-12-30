@@ -28,17 +28,18 @@
 </head>
 <body>
 <h1>Politique de confidentialité — Tirelire</h1>
-<p class="updated">Dernière mise à jour : 24 décembre 2026</p>
+<p class="updated">Dernière mise à jour : 30 décembre 2026</p>
 
 <p>Tirelire est une application de gestion de finances personnelles conçue pour
 fonctionner <strong>hors ligne</strong>. Le respect de votre vie privée est au cœur de sa
 conception : rien ne quitte votre appareil sans une action de votre part, et
-l'application ne comporte aucune fonctionnalité de suivi. Trois fonctions
+l'application ne comporte aucune fonctionnalité de suivi. Quatre fonctions
 facultatives utilisent un serveur : la comparaison des prix, la synchronisation
-entre vos appareils et les comptes partagés avec d'autres personnes.</p>
+entre vos appareils, les comptes partagés avec d'autres personnes et les dépenses à
+plusieurs ouvertes par un lien.</p>
 
 <h2>Données que nous collectons</h2>
-<p><strong>Aucune, sauf si vous choisissez d'utiliser l'une des trois fonctions
+<p><strong>Aucune, sauf si vous choisissez d'utiliser l'une des quatre fonctions
 ci-dessous.</strong></p>
 
 <h2>Comparaison des prix (facultative)</h2>
@@ -93,6 +94,30 @@ invitation valable une seule fois, pendant 24 heures.</p>
   moment-là.</li>
 </ul>
 
+<h2>Dépenses à plusieurs, par un lien (facultatives)</h2>
+<p>Un groupe de dépenses reste sur votre appareil, et sur les autres appareils de votre
+compte. Vous pouvez l'ouvrir aux autres participants avec un lien, qui
+fonctionne sans compte, dans un navigateur.</p>
+<ul>
+  <li><strong>Toute personne qui a le lien voit le groupe et peut y écrire</strong> : son
+  nom, les prénoms indiqués, les dépenses, qui a payé, pour qui, et les remboursements.
+  Elle ne voit rien d'autre de votre application. Ne donnez le lien qu'aux participants.</li>
+  <li>Ces données sont chiffrées sur l'appareil ou dans le navigateur avant l'envoi. La clé
+  est dans le lien lui-même, dans une partie que le navigateur n'envoie pas : le serveur
+  ne peut lire ni les prénoms, ni les montants.</li>
+  <li>Le serveur conserve, lisibles : un identifiant de groupe tiré au hasard, une empreinte
+  du lien, sa date de fin et, pour chaque élément chiffré, son type, un identifiant tiré au
+  hasard, sa taille et l'heure de sa modification.</li>
+  <li>Le lien cesse de fonctionner 7 jours après la dernière dépense, ou dès que vous le
+  coupez. Les données chiffrées du groupe restent sur le serveur tant qu'un participant
+  qui a un compte Tirelire garde le groupe ; elles sont effacées quand le dernier le supprime.</li>
+  <li>Chez une personne sans compte, le navigateur retient qui elle est dans le groupe, un
+  identifiant tiré au hasard et, sans réseau, ce qui n'est pas encore parti. Effacer les
+  données du site les supprime.</li>
+  <li>L'adresse IP est visible du serveur au moment de l'échange. Elle sert à limiter les
+  abus et n'est pas enregistrée avec le groupe.</li>
+</ul>
+
 <h2>Données que vous saisissez dans l'application</h2>
 <p>Toutes les données que vous créez dans Tirelire — comptes, transactions,
 budgets, objectifs d'épargne, échéances récurrentes, règles de catégorisation,
@@ -103,7 +128,7 @@ l'application :</p>
   <li>sur mobile et ordinateur : une base de données SQLite locale ;</li>
   <li>sur le web : le stockage IndexedDB de votre navigateur.</li>
 </ul>
-<p>Elles ne quittent votre appareil que par les trois fonctions facultatives décrites
+<p>Elles ne quittent votre appareil que par les quatre fonctions facultatives décrites
 plus haut, ou par un export que vous déclenchez vous-même.</p>
 
 <p>Sur Android, l'application n'est pas incluse dans la sauvegarde Google de votre
@@ -121,7 +146,7 @@ intégralement sur votre appareil ; aucun fichier n'est transmis à un tiers.</p
 vous dictez une dépense (la reconnaissance vocale est assurée par le service de votre
 téléphone ou de votre navigateur, par exemple celui de Google ou d'Apple, qui peut
 envoyer votre voix à ses serveurs ; Tirelire n'enregistre pas le son), les notifications si vous gardez le rappel du soir, l'appareil photo si
-vous scannez un code Tirelire, et l'accès réseau pour les trois fonctions facultatives.
+vous scannez un code Tirelire, et l'accès réseau pour les quatre fonctions facultatives.
 L'image de l'appareil photo est analysée sur votre téléphone ; elle n'est ni enregistrée
 ni envoyée. Sur Android, cette lecture utilise ML Kit, un composant de Google qui peut
 lui transmettre des données techniques sur son fonctionnement, jamais les images.
