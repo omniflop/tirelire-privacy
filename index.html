@@ -136,6 +136,11 @@ vous ayez donné l'une ou l'autre et confirmé.</p>
   Solana, <strong>XRPL Cluster</strong> (xrplcluster.com) pour XRP, <strong>Litecoin Space</strong>
   (litecoinspace.org) pour Litecoin, <strong>BlockCypher</strong> (blockcypher.com) pour Dogecoin. Ces services,
   indépendants de Tirelire, voient l'adresse demandée, ce qu'elle contient et votre adresse IP.</li>
+  <li>Si vous demandez à l'application de calculer ce que vous avez mis dans ce portefeuille, elle relit
+  les transactions de ces mêmes adresses auprès des services ci-dessus. Pour Ethereum, l'adresse est alors
+  aussi envoyée à <strong>Routescan</strong> (routescan.io), indépendant de Tirelire, qui voit l'adresse,
+  ses transactions et votre adresse IP. Les cours passés viennent de Coinbase, qui voit quelles
+  cryptomonnaies et quels jours sont demandés, mais pas vos adresses.</li>
   <li>La clé publique d'un compte n'est <strong>jamais envoyée</strong>. L'application en calcule
   les adresses sur votre téléphone, et n'envoie que ces adresses à <strong>blockchain.info</strong>,
   un service de Blockchain.com, indépendant de Tirelire, qui répond par leurs soldes. Ce service
