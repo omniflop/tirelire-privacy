@@ -36,7 +36,7 @@ conception : rien ne quitte votre appareil sans une action de votre part, et
 l'application ne comporte aucune fonctionnalité de suivi. Cinq fonctions
 facultatives utilisent un serveur : la comparaison des prix, la synchronisation
 entre vos appareils, les comptes partagés avec d'autres personnes, les dépenses à
-plusieurs ouvertes par un lien et la lecture d'un portefeuille Bitcoin.</p>
+plusieurs ouvertes par un lien et la lecture d'un portefeuille crypto.</p>
 
 <h2>Données que nous collectons</h2>
 <p><strong>Aucune, sauf si vous choisissez d'utiliser l'une des cinq fonctions
@@ -118,15 +118,20 @@ fonctionne sans compte, dans un navigateur.</p>
   abus et n'est pas enregistrée avec le groupe.</li>
 </ul>
 
-<h2>Portefeuille Bitcoin (facultatif)</h2>
-<p>Vous pouvez suivre la valeur d'un portefeuille Bitcoin en donnant une ou plusieurs de
-ses adresses publiques, ou la clé publique d'un compte entier. Rien n'est envoyé avant que
+<h2>Portefeuille crypto (facultatif)</h2>
+<p>Vous pouvez suivre la valeur d'un portefeuille Bitcoin ou Ethereum en donnant une ou plusieurs de
+ses adresses publiques, ou la clé publique d'un compte Bitcoin entier. Rien n'est envoyé avant que
 vous ayez donné l'une ou l'autre et confirmé.</p>
 <ul>
-  <li>Chaque adresse est envoyée à <strong>mempool.space</strong>, un service indépendant de
+  <li>Chaque adresse Bitcoin est envoyée à <strong>mempool.space</strong>, un service indépendant de
   Tirelire, qui répond par son solde et par le cours du bitcoin. Ce service voit l'adresse
   demandée, ce qu'elle contient et votre adresse IP ; il applique sa propre
   <a href="https://mempool.space/privacy-policy">politique de confidentialité</a>.</li>
+  <li>Chaque adresse Ethereum est envoyée à <a href="https://www.publicnode.com/privacy">PublicNode</a>, un service d'Allnodes
+  indépendant de Tirelire, qui répond par ce qu'elle contient : l'ether et les jetons les plus
+  connus. Ce service voit l'adresse demandée, ce qu'elle contient et votre adresse IP. Les cours
+  viennent de <strong>Coinbase</strong>, qui voit votre adresse IP, mais ni l'adresse Ethereum ni
+  ce que vous possédez.</li>
   <li>La clé publique d'un compte n'est <strong>jamais envoyée</strong>. L'application en calcule
   les adresses sur votre téléphone, et n'envoie que ces adresses à <strong>blockchain.info</strong>,
   un service de Blockchain.com, indépendant de Tirelire, qui répond par leurs soldes. Ce service
