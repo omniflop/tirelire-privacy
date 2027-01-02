@@ -120,22 +120,31 @@ fonctionne sans compte, dans un navigateur.</p>
 
 <h2>Portefeuille Bitcoin (facultatif)</h2>
 <p>Vous pouvez suivre la valeur d'un portefeuille Bitcoin en donnant une ou plusieurs de
-ses adresses publiques. Rien n'est envoyé avant que vous ayez donné une adresse et
-confirmé.</p>
+ses adresses publiques, ou la clé publique d'un compte entier. Rien n'est envoyé avant que
+vous ayez donné l'une ou l'autre et confirmé.</p>
 <ul>
   <li>Chaque adresse est envoyée à <strong>mempool.space</strong>, un service indépendant de
   Tirelire, qui répond par son solde et par le cours du bitcoin. Ce service voit l'adresse
   demandée, ce qu'elle contient et votre adresse IP ; il applique sa propre
   <a href="https://mempool.space/privacy-policy">politique de confidentialité</a>.</li>
+  <li>La clé publique d'un compte n'est <strong>jamais envoyée</strong>. L'application en calcule
+  les adresses sur votre téléphone, et n'envoie que ces adresses à <strong>blockchain.info</strong>,
+  un service de Blockchain.com, indépendant de Tirelire, qui répond par leurs soldes. Ce service
+  voit les adresses du compte, utilisées et à venir, qu'elles vont ensemble, ce qu'elles
+  contiennent et votre adresse IP ; il applique sa propre
+  <a href="https://www.blockchain.com/legal/privacy">politique de confidentialité</a>.</li>
+  <li>Cette clé est gardée chiffrée dans le coffre du téléphone (Keystore d'Android, Trousseau
+  d'iOS). Elle n'est ni synchronisée, ni dans le fichier de sauvegarde ; seuls le solde lu et une
+  empreinte de la clé le sont. Elle est effacée quand vous arrêtez de suivre le compte.</li>
   <li>Cette lecture a lieu à l'ouverture de l'application ou au retour dedans, au plus toutes
-  les six heures, quand vous ajoutez une adresse et quand vous la demandez. Aucune autre donnée
+  les six heures, quand vous ajoutez une adresse ou un compte et quand vous la demandez. Aucune autre donnée
   n'est envoyée.</li>
-  <li>Une adresse publique ne permet pas de dépenser. L'application ne demande jamais de
+  <li>Une adresse ou une clé publique ne permet pas de dépenser. L'application ne demande jamais de
   phrase secrète ni de clé privée ; si elle en reconnaît une, elle la refuse et l'efface.</li>
   <li>Les adresses sont enregistrées sur votre appareil et, si vous avez un compte Tirelire,
   synchronisées chiffrées, comme le reste : vos autres appareils les lisent alors aussi.
   Elles figurent dans le fichier de sauvegarde que vous exportez.</li>
-  <li>Enlever une adresse, ou supprimer le placement, arrête sa lecture.</li>
+  <li>Enlever une adresse ou un compte, ou supprimer le placement, arrête sa lecture.</li>
 </ul>
 
 <h2>Données que vous saisissez dans l'application</h2>
