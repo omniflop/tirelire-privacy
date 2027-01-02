@@ -119,8 +119,8 @@ fonctionne sans compte, dans un navigateur.</p>
 </ul>
 
 <h2>Portefeuille crypto (facultatif)</h2>
-<p>Vous pouvez suivre la valeur d'un portefeuille Bitcoin ou Ethereum en donnant une ou plusieurs de
-ses adresses publiques, ou la clé publique d'un compte Bitcoin entier. Rien n'est envoyé avant que
+<p>Vous pouvez suivre la valeur d'un portefeuille crypto (Bitcoin, Ethereum, BNB, Solana, XRP,
+Litecoin ou Dogecoin) en donnant une ou plusieurs de ses adresses publiques, ou la clé publique d'un compte Bitcoin entier. Rien n'est envoyé avant que
 vous ayez donné l'une ou l'autre et confirmé.</p>
 <ul>
   <li>Chaque adresse Bitcoin est envoyée à <strong>mempool.space</strong>, un service indépendant de
@@ -128,10 +128,19 @@ vous ayez donné l'une ou l'autre et confirmé.</p>
   demandée, ce qu'elle contient et votre adresse IP ; il applique sa propre
   <a href="https://mempool.space/privacy-policy">politique de confidentialité</a>.</li>
   <li>Chaque adresse Ethereum est envoyée à <a href="https://www.publicnode.com/privacy">PublicNode</a>, un service d'Allnodes
-  indépendant de Tirelire, qui répond par ce qu'elle contient : l'ether et les jetons les plus
-  connus. Ce service voit l'adresse demandée, ce qu'elle contient et votre adresse IP. Les cours
-  viennent de <strong>Coinbase</strong>, qui voit votre adresse IP, mais ni l'adresse Ethereum ni
+  indépendant de Tirelire, qui répond par ce qu'elle contient : l'ether, les BNB et les jetons
+  les plus connus. Ce service voit l'adresse demandée, ce qu'elle contient et votre adresse IP. Les cours
+  viennent de <strong>Coinbase</strong>, qui voit votre adresse IP, mais ni vos adresses ni
   ce que vous possédez.</li>
+  <li>Chaque autre adresse est envoyée au seul service qui lit son réseau : <strong>PublicNode</strong> pour
+  Solana, <strong>XRPL Cluster</strong> (xrplcluster.com) pour XRP, <strong>Litecoin Space</strong>
+  (litecoinspace.org) pour Litecoin, <strong>BlockCypher</strong> (blockcypher.com) pour Dogecoin. Ces services,
+  indépendants de Tirelire, voient l'adresse demandée, ce qu'elle contient et votre adresse IP.</li>
+  <li>Si vous demandez à l'application de calculer ce que vous avez mis dans ce portefeuille, elle relit
+  les transactions de ces mêmes adresses auprès des services ci-dessus. Pour Ethereum, l'adresse est alors
+  aussi envoyée à <strong>Routescan</strong> (routescan.io), indépendant de Tirelire, qui voit l'adresse,
+  ses transactions et votre adresse IP. Les cours passés viennent de Coinbase, qui voit quelles
+  cryptomonnaies et quels jours sont demandés, mais pas vos adresses.</li>
   <li>La clé publique d'un compte n'est <strong>jamais envoyée</strong>. L'application en calcule
   les adresses sur votre téléphone, et n'envoie que ces adresses à <strong>blockchain.info</strong>,
   un service de Blockchain.com, indépendant de Tirelire, qui répond par leurs soldes. Ce service
